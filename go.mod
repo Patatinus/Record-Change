@@ -3,7 +3,7 @@ module main.go
 go 1.26
 
 require (
-	github.com/cloudflare/cloudflare-go/v7 v7.15.0
+	github.com/cloudflare/cloudflare-go/v7 v7.16.0
 	github.com/gin-gonic/gin v1.12.0
 )
 
